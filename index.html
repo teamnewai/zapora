@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Zapora</title>
+<meta name="claude:search" content="موقع تعريفي لتطبيق Zapora لشحن رصيد الجوال وشرائح eSIM العالمية، مع رابط لتطبيق الأفراد وتطبيق نقطة البيع للمحلات. تصميم كحلي وبنفسجي وأخضر ليموني باللغة العربية. يشبه متاجر بطاقات الشحن الرقمية.">
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Zapora: شحن رصيد الجوال لكل الشركات وشرائح eSIM عالمية، للأفراد والمحلات. الكل رابح.">
+<meta name="theme-color" content="#F6F6FA">
+<link rel="icon" href="icon.svg">
+<link rel="manifest" href="manifest.json">
+<link rel="apple-touch-icon" href="icon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alexandria:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<style>
+.wrap{max-width:1160px;margin:0 auto;padding:0 20px}
+header.top{position:sticky;top:0;z-index:20;background:rgba(246,246,250,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+header.top .wrap{display:flex;align-items:center;justify-content:space-between;height:72px;gap:16px}
+header nav{display:flex;gap:26px}header nav a{color:var(--ink);text-decoration:none;font-size:15px}
+.hero{padding:48px 0 72px}
+.hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:48px;align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;font-size:13px;font-weight:600;color:var(--link);background:var(--or-soft);border-radius:999px;padding:6px 14px}
+.hero h1{font-size:52px;line-height:1.25;margin:18px 0 16px}
+.hero h1 span{color:var(--or)}
+.hero p{font-size:18px;line-height:1.9;color:var(--muted);margin:0 0 28px;max-width:540px}
+.cta{display:flex;gap:12px;flex-wrap:wrap}
+.phone{width:300px;margin:0 auto;background:var(--bg);border-radius:42px;border:10px solid var(--ink);padding:18px 14px 22px;box-shadow:0 30px 70px rgba(16,18,43,.2)}
+.pb{height:112px;border-radius:20px;background:var(--ink);color:#fff;position:relative;overflow:hidden;padding:14px;margin:12px 0}
+.pb i{position:absolute;width:140px;height:150px;border-radius:46% 54% 60% 40%;background:var(--or);left:-70px;top:-20px}
+.pg{display:grid;grid-template-columns:repeat(3,1fr);gap:7px}
+.pg div{height:58px;border-radius:14px;background:#fff;border:1px solid var(--line);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-size:10px;color:var(--muted)}
+section{padding:72px 0}
+.head{max-width:620px;margin-bottom:36px}.head .e{font-size:14px;font-weight:600;color:var(--link)}.head h2{font-size:36px;line-height:1.35;margin:8px 0 10px}.head p{font-size:16px;line-height:1.9;color:var(--muted);margin:0}
+.ops{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}
+.ops div{height:110px;border-radius:22px;background:#fff;border:1px solid var(--line);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;font-size:13px;color:var(--muted)}
+.ops .wm{font-size:24px}
+.esim{background:var(--ink);color:#fff;border-radius:32px;padding:48px;position:relative;overflow:hidden;display:grid;grid-template-columns:1fr 1fr;gap:32px;align-items:center}
+.esim .blob{position:absolute;width:320px;height:340px;border-radius:46% 54% 60% 40%;background:var(--or);left:-120px;top:-60px}
+.esim .blob2{position:absolute;width:180px;height:180px;border-radius:50%;background:var(--or2);left:80px;bottom:-110px}
+.dg{position:relative;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px}
+.dg div{height:56px;border-radius:16px;background:#fff;color:var(--ink);display:flex;align-items:center;gap:8px;padding:0 10px;font-size:13px;font-weight:600}
+.cc{width:32px;height:32px;border-radius:50%;background:var(--ink);color:#fff;display:flex;align-items:center;justify-content:center;font-size:10px;flex-shrink:0}
+.steps,.win{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}
+.st{background:#fff;border:1px solid var(--line);border-radius:24px;padding:26px}
+.st .n{width:44px;height:44px;border-radius:14px;background:var(--ink);color:var(--lime);display:flex;align-items:center;justify-content:center;font-size:19px;font-weight:700;margin-bottom:16px}
+.st h3{margin:0 0 8px;font-size:19px}.st p{margin:0;color:var(--muted);line-height:1.8;font-size:15px}
+.mer{background:#fff;border:1px solid var(--line);border-radius:32px;padding:44px;display:grid;grid-template-columns:1fr 1fr;gap:44px}
+.chk{list-style:none;padding:0;margin:0 0 24px;display:flex;flex-direction:column;gap:12px}
+.chk li{display:flex;gap:10px;line-height:1.6}
+form{background:var(--bg);border-radius:24px;padding:26px;display:flex;flex-direction:column;gap:14px}
+.f{display:flex;flex-direction:column;gap:6px}.f label{font-size:14px;font-weight:600}
+.f input,.f select{height:50px;border-radius:14px;border:1px solid #D6D7E4;padding:0 14px;font-family:inherit;font-size:16px;background:#fff;color:var(--ink)}
+.f input:focus,.f select:focus{outline:none;border-color:var(--or);box-shadow:0 0 0 3px var(--or-soft)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.ok{display:none;background:var(--ok-soft);color:var(--ok);border-radius:14px;padding:14px;font-weight:600}
+footer{background:var(--ink);color:var(--muted-dark);padding:36px 0}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:16px;flex-wrap:wrap}footer a{color:#fff;text-decoration:none}
+.ops a,.pg a,.dg a{text-decoration:none;cursor:pointer;transition:transform .15s,box-shadow .15s}
+.ops a{height:110px;border-radius:22px;background:#fff;border:1px solid var(--line);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;font-size:13px;color:var(--muted)}
+.pg a{height:58px;border-radius:14px;background:#fff;border:1px solid var(--line);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:3px;font-size:10px;color:var(--muted)}
+.dg a{height:56px;border-radius:16px;background:#fff;color:var(--ink);display:flex;align-items:center;gap:8px;padding:0 10px;font-size:13px;font-weight:600}
+.ops a:hover,.pg a:hover,.dg a:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(16,18,43,.12)}
+.cchips{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.cchips a{height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--line);background:#fff;color:var(--ink);text-decoration:none;display:flex;align-items:center;font-size:14px}.cchips a:hover{border-color:var(--or)}
+@media(max-width:960px){.hero .wrap,.esim,.mer{grid-template-columns:1fr}.hero h1{font-size:38px}.ops{grid-template-columns:repeat(3,minmax(0,1fr))}.steps,.win{grid-template-columns:1fr}header nav{display:none}.esim,.mer{padding:28px 20px;border-radius:24px}.head h2{font-size:28px}section{padding:52px 0}}
+@media(max-width:520px){.hero{padding:28px 0 48px}.hero h1{font-size:32px}.hero p{font-size:16px}.two{grid-template-columns:1fr}.phone{width:272px}.cta .btn{flex:1}.dg{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+</head>
+<body>
+<div style="background:#10122B;color:#fff;text-align:center;padding:10px 16px;font-size:14px;font-family:Alexandria,sans-serif">نسخة عرض قبل الإطلاق — الأسعار والعمليات تجريبية ولا يتم أي بيع أو خصم حقيقي</div>
+<header class="top"><div class="wrap">
+<a href="index.html" class="logo" aria-label="Zapora"><span class="logo-mark"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="#C8F560"><path d="M13 2L4 14h6l-1 8 9-12h-6l1-8z"/></svg></span><span class="logo-word">Zapora</span></a>
+<nav aria-label="القائمة"><a href="#ops">الشحن</a><a href="#esim">شرائح eSIM</a><a href="#how">كيف يعمل</a><a href="#merchants">للمحلات</a></nav>
+<a class="btn btn-dark" href="app.html" style="height:44px;font-size:14px">جرّب التطبيق</a>
+</div></header>
+<main>
+<div class="hero"><div class="wrap">
+<div><span class="pill"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="#4B2FD9"><path d="M13 2L4 14h6l-1 8 9-12h-6l1-8z"/></svg>Zapora.. الكل رابح</span>
+<h1>اشحن جوالك <span>بثانية</span>،<br>وسافر متصل بدون تجوال.</h1>
+<p>شحن رصيد لكل شركات الاتصالات في السعودية ودول ثانية، وشرائح eSIM عالمية بأقل سعر في السوق. وكل ريال تصرفه يرجع لك نقاط.</p>
+<div class="cta"><a class="btn btn-or" href="app.html">جرّب التطبيق الآن</a><a class="btn btn-light" href="#merchants">عندك محل؟ انضم</a></div></div>
+<div><div class="phone">
+<div style="display:flex;justify-content:space-between;align-items:center"><span style="display:flex;align-items:center;gap:8px"><span style="width:30px;height:30px;border-radius:50%;background:#4B2FD9"></span><b style="font-size:13px">أهلاً بك</b></span><span style="font-size:10px;border:1px solid var(--line);border-radius:999px;padding:5px 9px;background:#fff">SA السعودية</span></div>
+<a href="app.html?dst=GL" class="pb" style="display:block;text-decoration:none"><i></i><div style="position:relative;margin-right:0;text-align:right"><b style="font-size:14px">شرائح عالمية eSIM</b><div style="font-size:10px;color:var(--muted-dark)">سافر واتصل بدون تجوال</div></div></a>
+<div class="pg"><a href="app.html?c=SA&op=0"><span class="wm" style="color:#5B2DD3;font-size:14px">stc</span>إس تي سي</a><a href="app.html?c=SA&op=1"><span class="wm" style="color:#1B6FD1;font-size:14px">mobily</span>موبايلي</a><a href="app.html?c=SA&op=2"><span class="wm" style="color:#0E7C4E;font-size:14px">zain</span>زين</a><a href="app.html?c=SA&op=3"><span class="wm" style="color:#B8500F;font-size:14px">salam</span>سلام</a><a href="app.html?c=SA&op=4"><span class="wm" style="color:#C0213E;font-size:14px">virgin</span>فيرجن</a><a href="app.html?c=SA&op=5"><span class="wm" style="color:#0B7189;font-size:14px">lebara</span>ليبارا</a></div>
+</div></div></div></div>
+
+<section id="ops" style="padding-top:0"><div class="wrap">
+<div class="head"><span class="e">شحن رصيد</span><h2>كل شركات الاتصالات في مكان واحد</h2><p>في السعودية ومصر والإمارات والكويت والأردن. التطبيق يعرض شركات دولتك تلقائياً، وتقدر تشحن لأهلك في دولة ثانية.</p></div>
+<div class="ops"><a href="app.html?c=SA&op=0"><span class="wm" style="color:#5B2DD3">stc</span>إس تي سي</a><a href="app.html?c=SA&op=1"><span class="wm" style="color:#1B6FD1">mobily</span>موبايلي</a><a href="app.html?c=SA&op=2"><span class="wm" style="color:#0E7C4E">zain</span>زين</a><a href="app.html?c=SA&op=3"><span class="wm" style="color:#B8500F">salam</span>سلام</a><a href="app.html?c=SA&op=4"><span class="wm" style="color:#C0213E">virgin</span>فيرجن</a><a href="app.html?c=SA&op=5"><span class="wm" style="color:#0B7189">lebara</span>ليبارا</a></div><div class="cchips"><a href="app.html?c=SA">السعودية</a><a href="app.html?c=EG">مصر</a><a href="app.html?c=AE">الإمارات</a><a href="app.html?c=KW">الكويت</a><a href="app.html?c=JO">الأردن</a></div>
+</div></section>
+
+<section id="esim" style="padding-top:0"><div class="wrap"><div class="esim"><span class="blob"></span><span class="blob2"></span>
+<div style="position:relative"><span style="font-size:14px;color:#C8F560;font-weight:600">شرائح eSIM عالمية</span><h2 style="font-size:34px;line-height:1.35;margin:8px 0 12px">سافر واتصل بدون تجوال</h2><p style="color:var(--muted-dark);line-height:1.9;margin:0 0 20px">شريحة رقمية تفعّلها بمسح رمز QR، في أكثر من 150 دولة. وسعرنا دائماً أقل من المنافسين بـ 2.5%.</p><a class="btn btn-or" href="app.html?dst=GL">تصفّح الدول</a></div>
+<div class="dg"><a href="app.html?dst=AE"><span class="cc">AE</span>الإمارات</a><a href="app.html?dst=EG"><span class="cc">EG</span>مصر</a><a href="app.html?dst=TR"><span class="cc">TR</span>تركيا</a><a href="app.html?dst=EU"><span class="cc">EU</span>أوروبا</a><a href="app.html?dst=US"><span class="cc">US</span>أمريكا</a><a href="app.html?dst=GL"><span class="cc">GL</span>عالمية</a></div>
+</div></div></section>
+
+<section id="how" style="padding-top:0"><div class="wrap">
+<div class="head"><span class="e">الكل رابح</span><h2>ليش Zapora؟</h2></div>
+<div class="win">
+<div class="st"><div class="n">1</div><h3>العميل يربح</h3><p>أرخص سعر eSIM في السوق، وشحن بدون أي رسوم، ونقاط على كل ريال تتحول لرصيد.</p></div>
+<div class="st"><div class="n">2</div><h3>المحل يربح</h3><p>من أعلى العمولات في السوق، بدون مخزون بطاقات، وخدمات جديدة تجيب زبائن.</p></div>
+<div class="st"><div class="n">3</div><h3>كل شي بثانية</h3><p>اختر الشركة والمبلغ، ادفع، والرقم يوصلك فوراً وتشحن بضغطة.</p></div>
+</div></div></section>
+
+<section id="merchants" style="padding-top:0"><div class="wrap"><div class="mer">
+<div><span style="font-size:14px;font-weight:600;color:var(--link)">Zapora للمحلات</span><h2 style="font-size:32px;line-height:1.4;margin:8px 0 14px">بقالة أو محل جوالات؟ أغلب الربح لك.</h2>
+<p style="color:var(--muted);line-height:1.9;margin:0 0 20px">نقطة بيع على جوالك: اشحن رصيدك بتحويل بنكي، وبِع لأي عميل بضغطتين مع طباعة الإيصال.</p>
+<ul class="chk">
+<li><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#4B2FD9" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>أغلب ربح البطاقة للمحل، وZapora تاخذ 0.5% فقط</li>
+<li><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#4B2FD9" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>مستويات برونزي وفضي وذهبي، كل ما تبيع أكثر تربح أكثر</li>
+<li><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#4B2FD9" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6L9 17l-5-5"/></svg>شحن دولي وشرائح eSIM لزبائنك المقيمين والمسافرين</li>
+</ul>
+<a class="btn btn-dark" href="merchant.html">شاهد نقطة البيع</a></div>
+<form name="merchant-signup" method="POST" data-netlify="true" netlify-honeypot="bot-field" id="lf">
+<input type="hidden" name="form-name" value="merchant-signup">
+<p class="sr-only"><label>لا تملأ هذا الحقل <input name="bot-field"></label></p>
+<b style="font-size:20px">سجّل محلك</b><span style="font-size:14px;color:var(--muted)">اترك بياناتك ونتواصل معك عند الإطلاق.</span>
+<div class="f"><label for="n">الاسم</label><input id="n" name="name" required autocomplete="name"></div>
+<div class="f"><label for="s">اسم المحل</label><input id="s" name="shop" required></div>
+<div class="two"><div class="f"><label for="c">المدينة</label><select id="c" name="city" required><option value="">اختر</option><option>الرياض</option><option>جدة</option><option>مكة</option><option>المدينة</option><option>الدمام</option><option>الخبر</option><option>القصيم</option><option>أبها</option><option>تبوك</option><option>أخرى</option></select></div>
+<div class="f"><label for="p">رقم الجوال</label><input id="p" name="phone" type="tel" inputmode="tel" dir="ltr" placeholder="05xxxxxxxx" pattern="05[0-9]{8}" required></div></div>
+<div class="f"><label for="t">نوع المحل</label><select id="t" name="type"><option>بقالة / تموينات</option><option>محل جوالات</option><option>محطة وقود</option><option>أخرى</option></select></div>
+<button class="btn btn-or" type="submit">إرسال</button>
+<div class="ok" id="ok" role="status">تم استلام طلبك، بنتواصل معك قريباً.</div>
+</form></div></div></section>
+</main>
+<footer><div class="wrap"><a href="#" class="logo" style="color:#fff"><span class="logo-mark" style="background:#4B2FD9"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="#10122B"><path d="M13 2L4 14h6l-1 8 9-12h-6l1-8z"/></svg></span><span class="logo-word">Zapora</span></a>
+<div style="display:flex;gap:20px;flex-wrap:wrap"><a href="app.html">تطبيق الأفراد</a><a href="merchant.html">تطبيق المحلات</a></div><span>© 2026 Zapora</span></div></footer>
+<script>
+document.getElementById('lf').addEventListener('submit',function(e){e.preventDefault();var f=this;fetch('/',{method:'POST',headers:{'Content-Type':'application/x-www-form-urlencoded'},body:new URLSearchParams(new FormData(f)).toString()}).then(function(){f.querySelectorAll('input,select,button').forEach(function(x){x.disabled=true});document.getElementById('ok').style.display='block'}).catch(function(){alert('تعذّر الإرسال، حاول مرة ثانية')})});
+</script>
+</body>
+</html>
